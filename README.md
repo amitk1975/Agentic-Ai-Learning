@@ -11,4 +11,5 @@ My learning notes on agentic AI. Each topic has its own page in [`docs/`](docs/)
 ## How this repo is organised
 
 - `README.md` is the index. Add a row for each new topic.
+- `projects/` holds one self-contained folder per hands-on project (own venv, deps, notebook, keys). See [projects/README.md](projects/README.md).
 - `docs/` holds one numbered markdown file per topic, such as `01-mcp-servers.md`.

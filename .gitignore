@@ -1,0 +1,41 @@
+# OS
+.DS_Store
+.localized
+Thumbs.db
+
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Secrets & local config
+.env
+.env.*
+config.json
+*.key
+*.pem
+
+# Logs & temp
+*.log
+*.tmp
+
+# Vector stores / local data generated at runtime
+chroma_db/
+.chroma/
+
+# Exported submissions
+*.html
+
+# Editors
+.vscode/
+.idea/
